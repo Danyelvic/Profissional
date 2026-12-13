@@ -29,11 +29,11 @@ import openpyxl
 BASE_DIR = Path(__file__).resolve().parent
 
 PASTA_PROG_BOMBAS = Path(
-    r"C:\Users\Terra Brasil\Desktop\Program\Bombas"
+    r"C:\Users\SeuUsuario\Desktop\Program\Bombas"
 )
 
 CAMINHO_EXCEL = Path(
-    r"C:\Users\Terra Brasil\Desktop\CONTROLE DAS BOMBAS 01 E 02 (2).xlsx"
+    r"C:\Users\SeuUsuario\Desktop\CONTROLE DAS BOMBAS.xlsx"
 )
 
 FONTES_HORARIO_WEB = [
